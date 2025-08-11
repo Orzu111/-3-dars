@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <style>
+        body {
+            font-family: sans-serif;
+            background: #eef;
+            padding: 20px;
+            background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+        }
+
+        li {
+            list-style: none;
+            background: #e40000;
+            color: white;
+            margin: 5px 0;
+            padding: 5px;
+            cursor: pointer;
+        }
+
+        .done {
+            text-decoration: line-through;
+            color: gray;
+        }
+    </style>
+    <h3>📋 Vazifalar</h3>
+    <button onclick="addTask()">+ Vazifa qo‘shish</button>
+    <button onclick="filterList('all')">Hammasi</button>
+    <button onclick="filterList('done')">Bajarilgan</button>
+    <button onclick="filterList('not')">Bajarilmagan</button>
+    <p id="counter"></p>
+    <ul id="list"></ul>
+
+    <hr>
+    <h3>⏱ Sekundomer</h3>
+    <h2 id="time">0:0</h2>
+    <button onclick="start()">Start</button>
+    <button onclick="stop()">Stop</button>
+    <button onclick="reset()">Reset</button>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
